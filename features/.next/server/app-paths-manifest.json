@@ -1,0 +1,9 @@
+{
+  "/page": "app/page.js",
+  "/(listings)/listing-map-v1/page": "app/(listings)/listing-map-v1/page.js",
+  "/(agency)/agency-details/page": "app/(agency)/agency-details/page.js",
+  "/(blogs)/blog-details/[id]/page": "app/(blogs)/blog-details/[id]/page.js",
+  "/(listings)/listing-grid-v2/page": "app/(listings)/listing-grid-v2/page.js",
+  "/business-profile-management/page": "app/business-profile-management/page.js",
+  "/events-management/page": "app/events-management/page.js"
+}
